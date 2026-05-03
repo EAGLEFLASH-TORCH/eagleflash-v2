@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 30 20% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 30 20% 95%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 30 20% 95%;
+    --primary: 40 100% 72%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 30 20% 95%;
+    --muted: 0 0% 7%;
+    --muted-foreground: 30 7% 60%;
+    --accent: 32 78% 57%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 16%;
+    --input: 0 0% 16%;
+    --ring: 40 100% 72%;
+    --radius: 2px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0A0A0B;
+    color: #F5F0EB;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0A0A0B;
+    color: #F5F0EB;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #F5F0EB;
+  }
+
+  ::selection {
+    background-color: rgba(255, 210, 117, 0.2);
+    color: #F5F0EB;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0A0A0B;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2A2A2D;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #FFD275;
+  }
+}
